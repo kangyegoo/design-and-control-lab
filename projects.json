@@ -364,7 +364,12 @@
     "Heartbeat timeout",
     "Submodule PCB bring-up"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Switching two battery modules between parallel and series under load (2x speed)",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/battery-matrix-switching.mp4"
+    }
+   ],
    "id": "eds26-battery-matrix"
   },
   {
@@ -746,7 +751,16 @@
     "Real-time monitoring",
     "Fault testbed"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Pump test loop in operation",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/pump-loop-running.mp4"
+    },
+    {
+     "label": "Live pressure, flow and vibration readings",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/pump-monitoring-screen.mp4"
+    }
+   ],
    "titleEn": "펌프 고장진단 시스템",
    "id": "pump-fault-monitoring"
   },
@@ -799,7 +813,12 @@
     "TVS / emergency-stop protection design",
     "Inter-module board synchronization"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Output voltage stepping between modes in an open-circuit test",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/battery-output-switching.mp4"
+    }
+   ],
    "titleEn": "매트릭스 배터리 직/병렬 변환 시스템",
    "id": "reconfigurable-battery"
   },
@@ -827,7 +846,12 @@
     "Buck converter with DMA ADC",
     "SunPower C60 module"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Outdoor test with the solar panel and converter",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/mppt-outdoor-test.mp4"
+    }
+   ],
    "titleEn": "인공지능 태양광 패널 MPPT 제어",
    "id": "neural-mppt"
   },
@@ -1189,7 +1213,12 @@
     "ANSYS SIwave EMI analysis",
     "Bluetooth wireless control"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Converter bench test: meter reading while the input is raised",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/hv-converter-bench.mp4"
+    }
+   ],
    "titleEn": "30kV 고전압 DC/DC 컨버터",
    "id": "hv-converter-30kv"
   },
@@ -1359,7 +1388,12 @@
     "Cutting-force design from literature",
     "3-D modeling"
    ],
-   "links": [],
+   "links": [
+    {
+     "label": "Motor-driven track of the cutting mechanism",
+     "url": "https://kangyegoo.github.io/design-and-control-lab/media/cutter-belt-drive.mp4"
+    }
+   ],
    "titleEn": "자동 채소 절단기",
    "id": "cooking-veg-cutter"
   },
