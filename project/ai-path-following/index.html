@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Perception-Guided Agricultural Navigation · Design &amp; Control Lab</title>
+<meta name="description" content="In simulation, a farm robot followed a planned route and adjusted to the row it detected. The team tested depth-based row detection and path selection together in Gazebo.">
+<link rel="stylesheet" href="../detail.css"></head><body>
+<main><a class="back" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a>
+<img class="page__heroimg" src="cover.jpg" width="1200" alt="농업 로봇 경로생성 — 깊이영상·전역/지역 경로 추종">
+<h1 lang="en">Perception-Guided Agricultural Navigation</h1>
+<div class="subtitle">농업 로봇 경로생성 — 깊이영상·전역/지역 경로 추종</div>
+<p class="page__sum" lang="en">In simulation, a farm robot followed a planned route and adjusted to the row it detected. The team tested depth-based row detection and path selection together in Gazebo.</p>
+<section class="media videos"><h2>영상</h2><div class="grid"><figure class=""><iframe title="Earlier demonstration — Path planning (2025 Fall)" loading="lazy" src="https://www.youtube-nocookie.com/embed/C7oTYVO60aA?playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>Earlier demonstration — Path planning (2025 Fall)</figcaption></figure></div></section>
+<section class="media figs"><h2>그래프·결과</h2><div class="photos"><figure><img src="path_g1.webp" loading="lazy" role="button" tabindex="0" alt="Aisle boundaries and centerline found in a depth image"><figcaption>Aisle boundaries and centerline found in a depth image</figcaption></figure><figure><img src="path_g2.webp" loading="lazy" role="button" tabindex="0" alt="Path tracking test in the Gazebo simulator"><figcaption>Path tracking test in the Gazebo simulator</figcaption></figure></div></section>
+<section class="media "><h2>사진</h2><div class="photos"><img src="1.webp" loading="lazy" role="button" tabindex="0" alt="Perception-Guided Agricultural Navigation · 사진 1 확대"><img src="2.webp" loading="lazy" role="button" tabindex="0" alt="Perception-Guided Agricultural Navigation · 사진 2 확대"></div></section>
+<h2>프로젝트 개요</h2><div class="md" lang="en"><p>A depth camera estimates the center of the aisle. The controller switches between that local path and a global coverage route. Person detection can request a stop.</p><p>Two onboard computers exchanged the local path over Ethernet, and the integrated navigation test ran in Gazebo.</p></div>
+<dl><dt>소속</dt><dd>Graduate</dd><dt>연도</dt><dd>2026-1</dd><dt>분야</dt><dd class="tags"><span>Smart Mobility Robots</span><span>Capstone Design</span></dd><dt>사용 기술</dt><dd class="tags"><span>Depth-camera row-centerline extraction</span><span>Global/local path selection</span><span>Path-tracking control</span><span>UWB / IMU extended Kalman filter</span><span>Hailo person detection</span><span>Dual Raspberry Pi Ethernet link</span><span>Gazebo / RViz verification</span><span>Smartphone control and monitoring</span></dd></dl>
+
+<a class="bottom" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a></main>
+<dialog aria-label="사진 확대"><img alt=""><button aria-label="닫기">×</button></dialog>
+<script src="../photo.js"></script></body></html>

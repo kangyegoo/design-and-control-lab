@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regenerative Voltage Control for Robot Lifts · Design &amp; Control Lab</title>
+<meta name="description" content="Lowering a robot lift returns energy to its DC bus. A braking circuit was tested during a two-second descent with a 30 kg load.">
+<link rel="stylesheet" href="../detail.css"></head><body>
+<main><a class="back" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a>
+<img class="page__heroimg" src="cover.jpg" width="1200" alt="택배배달 로봇 안정성 확보 모듈">
+<h1 lang="en">Regenerative Voltage Control for Robot Lifts</h1>
+<div class="subtitle">택배배달 로봇 안정성 확보 모듈</div>
+<p class="page__sum" lang="en">Lowering a robot lift returns energy to its DC bus. A braking circuit was tested during a two-second descent with a 30 kg load.</p>
+<section class="media videos"><h2>영상</h2><div class="grid"><figure class=""><iframe title="Demonstration — Robot lift stability (2025 Fall)" loading="lazy" src="https://www.youtube-nocookie.com/embed/Upydv-g_jog?playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>Demonstration — Robot lift stability (2025 Fall)</figcaption></figure><figure class=""><iframe title="Hardware — Lift bench test (24 V battery, 30 kg)" loading="lazy" src="https://www.youtube-nocookie.com/embed/aQJgyJr8KOQ?playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>Hardware — Lift bench test (24 V battery, 30 kg)</figcaption></figure></div></section>
+<section class="media figs"><h2>그래프·결과</h2><div class="photos"><figure><img src="lift_g1.webp" loading="lazy" role="button" tabindex="0" alt="Measured bus voltage, current and gate signal during a lift descent"><figcaption>Measured bus voltage, current and gate signal during a lift descent</figcaption></figure></div></section>
+<section class="media "><h2>사진</h2><div class="photos"><img src="1.webp" loading="lazy" role="button" tabindex="0" alt="Regenerative Voltage Control for Robot Lifts · 사진 1 확대"><img src="2.webp" loading="lazy" role="button" tabindex="0" alt="Regenerative Voltage Control for Robot Lifts · 사진 2 확대"><img src="3.webp" loading="lazy" role="button" tabindex="0" alt="Regenerative Voltage Control for Robot Lifts · 사진 3 확대"><img src="4.webp" loading="lazy" role="button" tabindex="0" alt="Regenerative Voltage Control for Robot Lifts · 사진 4 확대"><img src="5.webp" loading="lazy" role="button" tabindex="0" alt="Regenerative Voltage Control for Robot Lifts · 사진 5 확대"></div></section>
+<h2>프로젝트 개요</h2><div class="md" lang="en"><p>The controller switches a braking resistor as bus voltage rises. The team designed the clamp circuit, the control board and the threshold logic.</p><p>The 41 V bench setup used 43.5 V and 42.5 V thresholds with a 10 Ω, 200 W resistor.</p></div>
+<dl><dt>소속</dt><dd>Graduate</dd><dt>연도</dt><dd>2025-2</dd><dt>분야</dt><dd class="tags"><span>Robot Core Components</span><span>Capstone Design</span></dd><dt>사용 기술</dt><dd class="tags"><span>MOSFET voltage clamping</span><span>Regenerative braking / back-EMF control</span><span>STM32G474 (250 kHz hysteresis)</span><span>Braking resistor (200 W, 10-27 Ω)</span><span>ACS722 current sensor / ACPL-C87B voltage sensor</span><span>TC4420 gate driver with IRFZ440N</span><span>CAN-based control</span><span>Plug-and-play retrofit PCB</span></dd></dl>
+
+<a class="bottom" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a></main>
+<dialog aria-label="사진 확대"><img alt=""><button aria-label="닫기">×</button></dialog>
+<script src="../photo.js"></script></body></html>

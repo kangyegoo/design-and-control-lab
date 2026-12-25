@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Learning-Assisted MPPT Control · Design &amp; Control Lab</title>
+<meta name="description" content="A solar controller uses eight voltage–current samples to choose where to begin tracking peak power under uneven shade.">
+<link rel="stylesheet" href="../detail.css"></head><body>
+<main><a class="back" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a>
+<img class="page__heroimg" src="cover.jpg" width="1200" alt="인공지능 태양광 패널 MPPT 제어">
+<h1 lang="en">Learning-Assisted MPPT Control</h1>
+<div class="subtitle">인공지능 태양광 패널 MPPT 제어</div>
+<p class="page__sum" lang="en">A solar controller uses eight voltage–current samples to choose where to begin tracking peak power under uneven shade.</p>
+
+<section class="media "><h2>사진</h2><div class="photos"><img src="1.webp" loading="lazy" role="button" tabindex="0" alt="Learning-Assisted MPPT Control · 사진 1 확대"><img src="2.webp" loading="lazy" role="button" tabindex="0" alt="Learning-Assisted MPPT Control · 사진 2 확대"></div></section>
+<h2>프로젝트 개요</h2><div class="md" lang="en"><p>A small neural network runs on the controller and estimates an initial duty ratio. Conventional perturb-and-observe control then refines the operating point.</p><p>The project produced a controller board and an embedded inference workflow.</p></div>
+<dl><dt>소속</dt><dd>Graduate</dd><dt>연도</dt><dd>2026-1</dd><dt>분야</dt><dd class="tags"><span>Robot Core Components</span><span>Capstone Design</span></dd><dt>참여 부원</dt><dd>김민성, 김종채, 김태환, 박소연</dd><dt>사용 기술</dt><dd class="tags"><span>STM32N657 (integrated NPU)</span><span>ANN-based MPPT (16-32-16-1)</span><span>Global MPP tracking under partial shading</span><span>Perturb-and-observe fine tracking</span><span>INT8 post-training quantization / TFLite</span><span>X-CUBE-AI on-device inference</span><span>MATLAB Simulink dataset generation</span><span>Buck converter with DMA ADC</span><span>SunPower C60 module</span></dd></dl>
+
+<a class="bottom" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a></main>
+<dialog aria-label="사진 확대"><img alt=""><button aria-label="닫기">×</button></dialog>
+<script src="../photo.js"></script></body></html>

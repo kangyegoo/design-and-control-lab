@@ -1,0 +1,1487 @@
+{
+ "source": "https://showcase.zetin.uos.ac.kr/data/projects.json",
+ "fetched": "2026-12-25",
+ "projects": [
+  {
+   "title": "Self-Sensing Field Mill for DC Electric Fields",
+   "titleEn": "고주파 주입을 이용한 직류 전기장 센서",
+   "affiliation": "Graduate",
+   "members": [
+    "송우진"
+   ],
+   "summary": "A field mill measures a DC electric field using the sensing electrode itself to track rotor position. The prototype produced a mean demodulated output of 13.4 mV at 10 kV/m and 1,000 rpm.",
+   "description": "The electronics inject a high-frequency signal and track changes in capacitance as the rotor passes the electrode.\n\nOn the bench, the recovered phase reference switched at the electric signal’s zero crossings. The measurement covers one operating point. A bipolar field sweep against a reference meter would establish linearity.\n\n**Related conference paper**\nICEMS 2026, Singapore · Ujin Song and Ye Gu Kang · TEMS-0502",
+   "tech": [
+    "Electric-field sensing",
+    "Capacitive self-sensing",
+    "High-frequency injection",
+    "Synchronous demodulation"
+   ],
+   "links": [
+    {
+     "label": "Project brief (PDF)",
+     "url": "https://drive.google.com/open?id=1cCkqEKcplXc39NW25s5aH9sEvjMST2Jc"
+    },
+    {
+     "label": "Field-mill prototype demonstration (video)",
+     "url": "https://drive.google.com/open?id=13LW5jprAZDDjsYJPbGOc0QlJ_JcDWxMY"
+    },
+    {
+     "label": "Electric-field simulation (video)",
+     "url": "https://drive.google.com/open?id=1Vjoa_JkGQZ1lvYshW5sJB2qT-WlrG1qz"
+    }
+   ],
+   "category": "Robot Core Components",
+   "year": 2026,
+   "id": "self-sensing-field-mill"
+  },
+  {
+   "title": "Online Battery Impedance in Motor Drives",
+   "titleEn": "모터 구동 시스템의 온라인 배터리 임피던스 측정",
+   "affiliation": "Graduate",
+   "members": [
+    "전완"
+   ],
+   "summary": "A drive converter measured battery impedance at 37 frequencies in under 20 seconds while the pack exchanged power with a 48 V bus.",
+   "description": "The four-switch buck–boost stage injects a small current perturbation between the battery and the DC link. An embedded controller measures the voltage and current response from 10 Hz to 10 kHz.\n\nOn a physical pack, charging and resistive-load measurements agreed within 1.05% in magnitude and 0.57° in phase. This comparison measures repeatability across operating modes. Establishing absolute accuracy requires a reference instrument.\n\n**Related conference paper**\nICEMS 2026, Singapore · Wan Jeon and Ye Gu Kang · TEMS-0394",
+   "tech": [
+    "Battery impedance spectroscopy",
+    "Four-switch buck–boost converter",
+    "Embedded measurement",
+    "Motor drives"
+   ],
+   "links": [
+    {
+     "label": "Project brief (PDF)",
+     "url": "https://drive.google.com/open?id=175mtrXGGDHKnq_xrKPyRom5A3MMFAPSE"
+    }
+   ],
+   "category": "Robot Core Components",
+   "year": 2026,
+   "id": "online-battery-impedance"
+  },
+  {
+   "title": "Estimating Losses in Electric Tracked Vehicles",
+   "titleEn": "전동 궤도차량의 내부 저항 및 관성 추정",
+   "affiliation": "Graduate",
+   "members": [
+    "장정우"
+   ],
+   "summary": "Track friction can make a vehicle appear heavier to its controller. A 12-tonne vehicle simulation separated internal track losses from the torque required to move the vehicle.",
+   "description": "The estimator uses drive signals during turns, acceleration and travel on slopes to distinguish inertia from internal resistance.\n\nThe simulation recovered differences between the left and right tracks. Ignoring those losses inflated the estimates of mass and motion resistance. Monitoring those differences could help engineers investigate drivetrain drag.\n\n**Related conference paper**\nICEMS 2026, Singapore · Jungwoo Jang and Ye Gu Kang · TEMS-0551",
+   "tech": [
+    "Tracked mobility",
+    "Parameter estimation",
+    "Electric drives",
+    "Multibody simulation"
+   ],
+   "links": [
+    {
+     "label": "Project brief (PDF)",
+     "url": "https://drive.google.com/open?id=1W7gtzu0jGi3O3aYisoIlmAk7KHkC5JeH"
+    },
+    {
+     "label": "Multibody tracked-vehicle simulation (video)",
+     "url": "https://drive.google.com/open?id=10pDscaXePQMYgkT1FnC-f-OYZnDfodHg"
+    }
+   ],
+   "category": "Smart Mobility Robots",
+   "year": 2026,
+   "id": "tracked-vehicle-parameter-estimation"
+  },
+  {
+   "title": "Predicting Ball Motion from Robot Joint Torque",
+   "titleEn": "로봇 관절 토크를 이용한 접촉 후 이동 방향 추정",
+   "affiliation": "Graduate",
+   "members": [
+    "김남균"
+   ],
+   "summary": "Robot joint torque can help predict where a ball will stop when the camera loses sight of it. A simulated ground pass ended 1.3 cm from the predicted point.",
+   "description": "A momentum observer reconstructs contact force. Integrating force over the kick gives the impulse for a ground-motion model that predicts direction and travel distance.\n\nThe simulated pass had a direction error of 0.004° with known starting position and ground parameters. Physical trials must account for friction and uncertain contact conditions.\n\n**Related conference paper**\nICEMS 2026, Singapore · Namgyun Kim and Ye Gu Kang · TEMS-0821",
+   "tech": [
+    "Robot joint torque",
+    "Momentum observer",
+    "Contact impulse",
+    "Robot motion estimation"
+   ],
+   "links": [
+    {
+     "label": "Project brief (PDF)",
+     "url": "https://drive.google.com/open?id=12_BI7o7alAHEQw2-RNfWZdHEoPEZOwQw"
+    },
+    {
+     "label": "Robot ground-pass simulation (video)",
+     "url": "https://drive.google.com/open?id=1fsH-YCzuoCJsrv9qrxi6HThWIcDMfPaW"
+    }
+   ],
+   "category": "Field Service Robots",
+   "year": 2026,
+   "id": "robot-joint-contact-estimation"
+  },
+  {
+   "title": "Detecting Wear in Single-Phase Fan Motors",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2026,
+   "members": [
+    "신희문"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A cooling fan’s electrical signals reveal changes in blade load. Bench tests across four wear stages showed a 10–34% drop in estimated aerodynamic load.",
+   "description": "Blade wear changes how much torque a fan needs to move air. The observer uses winding current and rotor speed to estimate that load during operation.\n\nThe bench study examined uniform wear. Simulation also reproduced faster torque fluctuations as blades passed the sensor. Detecting those fluctuations on hardware requires faster speed estimates.\n\n**Related conference paper**\nICEMS 2026, Singapore · Heemun Shin and Ye Gu Kang · TEMS-0503",
+   "tech": [
+    "BLDC fans",
+    "Condition monitoring",
+    "Disturbance observers",
+    "Winding current"
+   ],
+   "links": [
+    {
+     "label": "Project brief (PDF)",
+     "url": "https://drive.google.com/open?id=1ldc-rauN7cvUKvvVapimGo7aJ-wdwY1T"
+    }
+   ],
+   "titleEn": "단상 BLDC 팬모터의 마모 진단",
+   "id": "self-diag-cooling-fan"
+  },
+  {
+   "title": "Digital-Twin Control Study for a Commercial Power Wheelchair",
+   "titleEn": "전동휠체어 디지털 트윈 — 경사 정지·재출발과 보행자 대응 시뮬레이션 (2026-2)",
+   "category": "Smart Mobility Robots, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "박지원",
+    "강성우",
+    "백송현"
+   ],
+   "summary": "A power wheelchair stopped within 1.3 m at 6 km/h across 482 simulated pedestrian encounters. The digital twin also tested hill starts and ride comfort.",
+   "description": "The controller anticipates encounters, slows before obstructed doorways and manages braking and restart on slopes. The simulated pedestrian tests covered five scenarios.\n\nOn an 8% grade, engaging the brake at the first sign of rollback cut the movement during a stop from 28.2 to 0.2 cm. On a 132.7 m virtual campus route, all 120 runs finished without contact. All results come from a three-dimensional physics simulation.",
+   "tech": [
+    "Isaac Sim digital twin",
+    "Wheelchair dynamics simulation",
+    "Wheel-slip estimation",
+    "Occupant-weight estimation",
+    "Left–right wheel coordination",
+    "Collision-envelope modeling",
+    "Terrain map validation",
+    "Baseline vs improved control"
+   ],
+   "links": [
+    {
+     "label": "Wheelchair and pedestrians on a campus route · simulation video (99 s)",
+     "url": "https://songar2.github.io/nanomob-slides-qca9n/media/w12_campus.mp4"
+    },
+    {
+     "label": "Automatic braking at a doorway · simulation video (19 s)",
+     "url": "https://songar2.github.io/nanomob-slides-qca9n/media/e2_system.mp4"
+    },
+    {
+     "label": "Six-wheel concept at a 3 cm curb · simulation video (10 s)",
+     "url": "https://songar2.github.io/nanomob-slides-qca9n/media/e5_curb3_c1.mp4"
+    },
+    {
+     "label": "Early-concept simulation — Rocker-bogie curb traversal (week 4)",
+     "url": "https://www.youtube.com/watch?v=tvY45WDFsJg"
+    },
+    {
+     "label": "Uphill stop and restart · simulation",
+     "url": "https://www.youtube.com/watch?v=lpZzbH1qYOc"
+    },
+    {
+     "label": "Campus route with pedestrians, bicycles and cars · simulation video (3 min 22 s)",
+     "url": "https://songar2.github.io/nanomob-slides-qca9n/media/w13_campus.mp4"
+    },
+    {
+     "label": "Obstacle avoidance on a campus path · Isaac Sim",
+     "url": "https://www.youtube.com/watch?v=vMaKMWjVz6Q"
+    }
+   ],
+   "id": "eds26-wheelchair-rocker-bogie"
+  },
+  {
+   "title": "Autonomous Pallet-Handling Forklift",
+   "titleEn": "자율 지게차 — 실차 지도 작성·팔레트 운반과 시뮬레이션 (2026-2)",
+   "category": "Smart Mobility Robots, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "김광민"
+   ],
+   "summary": "A scaled forklift mapped its surroundings, located itself, carried a pallet and returned in a 5 min 26 s demonstration. An operator selected the pallet and the drop-off point.",
+   "description": "The vehicle maps the floor, estimates its position, inserts the forks, carries the pallet and returns as one continuous sequence.\n\nThe team designed the main controller board, the wheel and steering encoder boards and the mounting parts. An onboard computer sends commands to the board, which drives the traction, steering and lift motors.\n\nA simulated warehouse supports pallet-detection and unloading studies. Its median unloading error was 14.7 mm over 82 pallet transfers.",
+   "tech": [
+    "2D LiDAR SLAM",
+    "RGB-D pallet detection",
+    "Path planning",
+    "Browser operator console",
+    "ROS 2",
+    "DRV8244 motor drivers",
+    "MT6701 / KTH7801 encoders",
+    "LVDS sensor links",
+    "STM32H743"
+   ],
+   "links": [
+    {
+     "label": "Mapping, pallet transport and return with the real vehicle · demonstration video (5 min 26 s)",
+     "url": "https://drive.google.com/file/d/17fzu_vT41cPK1xcrZbHlh2Xmq_CVmfu2/view"
+    },
+    {
+     "label": "Pallet insertion and lifting with the real vehicle · video, 6× speed in parts",
+     "url": "https://www.youtube.com/watch?v=YHGYKkO7F8Y"
+    },
+    {
+     "label": "First remote-controlled drive of the development vehicle · video (24 s)",
+     "url": "https://lightminn.github.io/forklift-presentations/week-16/assets/s03_drive.mp4"
+    },
+    {
+     "label": "Simulation — Pallet transport (2026 Fall, week 4)",
+     "url": "https://www.youtube.com/watch?v=hx9CpYJaU6U"
+    },
+    {
+     "label": "Simulation — Replanning around an obstacle (2026 Fall, week 6)",
+     "url": "https://www.youtube.com/watch?v=8MUTSDNVWWw"
+    },
+    {
+     "label": "Concept animation — Warehouse aisle (2026 Fall, week 8)",
+     "url": "https://www.youtube.com/watch?v=hL8G_zJJ_Cg"
+    },
+    {
+     "label": "Taking a pallet out of a trailer · simulation",
+     "url": "https://www.youtube.com/watch?v=Tn6-iDviFnk"
+    },
+    {
+     "label": "Pallet entry and lift · animation",
+     "url": "https://www.youtube.com/watch?v=Vz6yjultX6I"
+    },
+    {
+     "label": "Turning into a pallet · animation",
+     "url": "https://www.youtube.com/watch?v=W2F_QDQ91qU"
+    },
+    {
+     "label": "Pallet transport between conveyors · animation",
+     "url": "https://www.youtube.com/watch?v=_mWD8GhSM_w"
+    },
+    {
+     "label": "Camera-guided pallet approach · simulation",
+     "url": "https://www.youtube.com/watch?v=OQrJonbKdjI"
+    },
+    {
+     "label": "Moving a pallet from a raised stand · simulation",
+     "url": "https://www.youtube.com/watch?v=L0sQe59TrFo"
+    }
+   ],
+   "id": "eds26-autonomous-forklift"
+  },
+  {
+   "title": "Tracked Farm Vehicle Drive and Remote Control",
+   "titleEn": "농기구 자율주행 궤도 주행체 — 구동 복원·인버터 진단·무선 조종 (2026-2)",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [],
+   "summary": "A tracked farm vehicle was returned to wireless driving. The team rebuilt the control link and used speed and inverter waveforms to examine the drive.",
+   "description": "The platform ran back and forth on the floor for about seven minutes. With speed commands of ±600 rpm, the two tracks recorded speed magnitudes of 580–630 rpm.\n\nThe engineering work covered wireless control, inverter gate-waveform measurement, gate-resistance tests and speed logging.",
+   "tech": [
+    "Tracked vehicle drive",
+    "BLDC Hall-sensor commutation",
+    "Inverter fault analysis",
+    "Gate-driver waveform measurement",
+    "Dead-time analysis",
+    "STM32",
+    "Raspberry Pi",
+    "Wireless gamepad control"
+   ],
+   "links": [
+    {
+     "label": "Wireless phone control, forward and reverse runs (2026 Fall)",
+     "url": "https://www.youtube.com/watch?v=qwqQGCRLQ1I"
+    },
+    {
+     "label": "Phone control and track drive on the bench (2026 Fall)",
+     "url": "https://www.youtube.com/watch?v=I_E23qZbgZI"
+    },
+    {
+     "label": "Night driving of the tracked vehicle (2026 Fall)",
+     "url": "https://www.youtube.com/watch?v=kfSOQ-ev92Q"
+    }
+   ],
+   "id": "eds26-tracked-vehicle-drive"
+  },
+  {
+   "title": "Following Control for a Green-Onion Harvester",
+   "titleEn": "대파수확기 추종 운반차 — UWB·IMU 추정과 다중제약 MPC (2026-2)",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "조하늘",
+    "김도현"
+   ],
+   "summary": "A vehicle controller designed for harvest transport held a mean gap of 3.82 m against a 3.8 m target in a vehicle test. Of 19,524 samples, 85% fell between 3.3 and 4.3 m.",
+   "description": "The controller combines four ultra-wideband ranges with inertial measurements. Model predictive control accounts for constraints as the transport vehicle follows the harvester. A four-layer control board built by the team connects the sensors, the vehicle and the computer.\n\nThe gap is the controller's own estimate from its ranging and inertial sensors. In a simulated three-row field, the root-mean-square error was 13 cm in the gap and 16 cm sideways.",
+   "tech": [
+    "Vehicle following control",
+    "UWB / IMU sensing",
+    "ESP32 Wi-Fi UDP link",
+    "CAN bus protocol",
+    "STM32H562",
+    "Four-layer PCB design",
+    "Linear-actuator lever control",
+    "Time synchronization"
+   ],
+   "links": [
+    {
+     "label": "Following control in a three-row field · Gazebo simulation video (3 min 38 s)",
+     "url": "https://drive.google.com/file/d/1-lryJuRbMkiysmNdw2tMMjQcmKIzzkd1/view"
+    },
+    {
+     "label": "Tracked transport vehicle driving and turning on soil · video",
+     "url": "https://www.youtube.com/watch?v=PAE70cZHM5o"
+    }
+   ],
+   "id": "eds26-harvester-following"
+  },
+  {
+   "title": "Modular Battery Matrix with CAN Coordination",
+   "titleEn": "매트릭스 배터리 — CAN 동기 전환 서브모듈·마스터 보드 (2026-2)",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "전완",
+    "김서현",
+    "박소린"
+   ],
+   "summary": "Two battery submodules changed between parallel and series connections in 10–14 ms on the bench. A common CAN command coordinates the switches.",
+   "description": "A master board schedules the transition after the submodules acknowledge the requested state. In timing tests on development boards, the switching instants differed by 0.13 µs.\n\nThe team built and assembled the submodule boards and the master board. Two physical submodules switched between parallel and series operation with single lithium cells at loads of 0.1 to 0.5 A.\n\nA four-unit simulation covers parallel, two-series/two-parallel and series operation and was used to design the precharge sequence.",
+   "tech": [
+    "Reconfigurable battery (4P / 2S2P / 4S)",
+    "MOSFET switching submodules",
+    "STM32G0 / STM32G474",
+    "CAN synchronization (500 kbps)",
+    "Buck converter",
+    "Switching-hazard analysis",
+    "Heartbeat timeout",
+    "Submodule PCB bring-up"
+   ],
+   "links": [],
+   "id": "eds26-battery-matrix"
+  },
+  {
+   "title": "Predictive MPPT for Solar Vehicles",
+   "titleEn": "차량용 예측형 MPPT — 그림자 도달 예측과 GaN 부스트 컨버터 (2026-2)",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "이재현",
+    "홍유민"
+   ],
+   "summary": "A vehicle camera predicts when shade will reach a solar panel. On synthetic driving sequences, correcting camera pose raised the share of arrivals predicted within 0.2 seconds from 28.9% to 70.6%.",
+   "description": "Sky and forward cameras are intended to give the solar controller advance information. A moving-panel bench demonstrated duty changes tied to virtual vehicle position.\n\nThe team also designed and built a GaN boost converter. In a bench test, it held about 24 V as the input fell from 12 to 10.5 V and returned.",
+   "tech": [
+    "Predictive MPPT",
+    "SegFormer-B1 shadow segmentation",
+    "INT8 quantization (ONNX QDQ)",
+    "STM32N6",
+    "Time-to-arrival estimation",
+    "Camera geometry",
+    "GaN synchronous boost (EPC2304)",
+    "OV5642 camera"
+   ],
+   "links": [
+    {
+     "label": "Shading panel moving across a solar panel · test video",
+     "url": "https://www.youtube.com/watch?v=PHA03FhnDnI"
+    }
+   ],
+   "id": "eds26-predictive-mppt"
+  },
+  {
+   "title": "Vibration Test Platform for Rotating Machinery",
+   "titleEn": "회전기기 진동 시험기 — IEPE 계측·폐루프 진폭 제어 (2026-2)",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "한준혁"
+   ],
+   "summary": "A feedback-controlled shaker followed three vibration targets at 160 Hz on the X axis. The rig supplies controlled excitation for rotating-machine diagnostics.",
+   "description": "A three-axis accelerometer measures vibration while the controller adjusts the shaker drive. One custom board carries both the shaker drive and the sensor interface.\n\nFor targets of 0.5, 0.4 and 0.3 g, the controller's amplitude reading, which includes measurement noise, settled within 1.5%. A desktop application displays waveforms and spectra. Acceleration values use the sensor's datasheet sensitivity.",
+   "tech": [
+    "IEPE accelerometer",
+    "Shaker drive",
+    "Closed-loop amplitude control",
+    "STM32G474",
+    "32 kHz ADC with DMA",
+    "MATLAB GUI",
+    "Power spectral density",
+    "Altium PCB design"
+   ],
+   "links": [
+    {
+     "label": "Shaker connected to the full measurement chain · week 7 video",
+     "url": "https://drive.google.com/file/d/1H7IKP6xJEiR9ym6A8scEdZLOPQphQce3/view"
+    }
+   ],
+   "id": "eds26-vibration-tester"
+  },
+  {
+   "title": "Voltage–Charge Monitoring for DBD Plasma",
+   "titleEn": "DBD 플라즈마 전원·V–Q 원격 모니터링 (2026-2)",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "affiliation": "Undergraduate",
+   "members": [
+    "이도현",
+    "장동화"
+   ],
+   "summary": "Moving plasma monitoring onto a microcontroller cut each packet to 72 bytes. All 445 voltage–charge pairs matched the reference computation.",
+   "description": "A dielectric-barrier-discharge source runs from a switching power stage. The controller computes charge–voltage pairs locally and transmits the results over MQTT. Operators can change the drive frequency and pulse width from a web page.\n\nThe team redesigned the high-voltage board for better insulation and added a hardware interlock sequence for power-up and shutdown.",
+   "tech": [
+    "Dielectric barrier discharge (DBD)",
+    "High-voltage dividers",
+    "AMC1311 isolated amplifier",
+    "STM32",
+    "Bluetooth / Raspberry Pi",
+    "HTTP polling / MQTT",
+    "Q–V Lissajous display",
+    "PWM soft start"
+   ],
+   "links": [
+    {
+     "label": "Frequency change from the server · video",
+     "url": "https://drive.google.com/file/d/17GeLKw9hJenyciWQaJht2lE_gQz444Pq/view"
+    },
+    {
+     "label": "Raspberry Pi control logic · video",
+     "url": "https://drive.google.com/file/d/19fFJKCacQdZsbl0KywzCPHEeTGmGnx9T/view"
+    }
+   ],
+   "id": "eds26-plasma-vq-monitoring"
+  },
+  {
+   "title": "Rocker-Bogie Mobile Platform",
+   "titleEn": "극한환경 이동 플랫폼 — 로커보기 + 4륜 독립조향",
+   "category": "AI Startup Camp",
+   "year": 2026,
+   "members": [],
+   "affiliation": "Undergraduate",
+   "summary": "A six-wheel rover combines passive suspension with independent steering at four wheels. Straight-line driving was shown on the physical rover, and obstacle and slope tests were run in simulation.",
+   "description": "A differential bar links the two sides of the suspension to moderate body tilt on uneven ground. Six drive motors and four steering actuators share a CAN network.\n\nThe work covered mechanism design, the power-distribution board, motor control and simulation of obstacles and slopes.",
+   "tech": [
+    "Rocker-bogie suspension",
+    "Four-wheel independent steering",
+    "Ackermann steering geometry",
+    "CAN communication",
+    "MuJoCo morphology design",
+    "Isaac Sim physics validation",
+    "Power-distribution PCB with three-domain grounding",
+    "IMU and wheel odometry"
+   ],
+   "links": [
+    {
+     "label": "Simulation — Curved-course traversal (2026 Summer)",
+     "url": "https://www.youtube.com/watch?v=dcbwhsfdYrk"
+    },
+    {
+     "label": "Six-wheel rover on a slope · simulation",
+     "url": "https://www.youtube.com/watch?v=mKPQE-1RrR8"
+    }
+   ],
+   "id": "camp-mobile-platform"
+  },
+  {
+   "title": "Humanoid Design and Control",
+   "titleEn": "2족 보행로봇 — 설계·제어·강화학습 (2026 여름)",
+   "category": "AI Startup Camp",
+   "year": 2026,
+   "members": [],
+   "affiliation": "Undergraduate",
+   "summary": "Moving ankle motors higher on a humanoid leg reduced estimated swing inertia by about 20% in CAD. Two pushrods transmit ankle motion.",
+   "description": "The 645 mm lower body has six joints in each leg. Moving the rods together pitches the foot. Moving them differentially produces roll.\n\nThe team designed the lower body in CAD and trained a walking policy in simulation.",
+   "tech": [
+    "QDD actuator and reducer selection",
+    "PD and impedance control",
+    "MuJoCo digital twin",
+    "Reinforcement-learning reward design",
+    "Lower-body CAN bus",
+    "Fusion 360 CAD",
+    "Mass distribution optimization"
+   ],
+   "links": [
+    {
+     "url": "https://drive.google.com/file/d/1HUKCuhkuInK5jTnQt288UFSZFJbwmMWx/view",
+     "label": "Simulation — biped locomotion"
+    }
+   ],
+   "id": "camp-humanoid"
+  },
+  {
+   "title": "Quadruped Perception and Locomotion",
+   "titleEn": "로봇 안내견 제작 — 강화학습 보행·Depth 지각 (2026 여름)",
+   "category": "AI Startup Camp",
+   "year": 2026,
+   "members": [
+    "백송현",
+    "이상훈"
+   ],
+   "affiliation": "Undergraduate",
+   "summary": "A simulated quadruped uses camera depth to estimate terrain while walking over rough ground and stairs.",
+   "description": "A compact vision transformer converts an 84 × 84 depth image into 187 terrain values. A walking policy combines that estimate with joint feedback and commands 12 joints at 50 Hz.\n\nThe team trained the policies with reinforcement learning and evaluated terrain reconstruction and closed-loop walking in simulation.",
+   "tech": [
+    "Isaac Lab reinforcement learning",
+    "TinyDepthViT (depth-to-terrain scan)",
+    "ROS 2 50 Hz runtime",
+    "TorchScript deployment",
+    "AK70-10 and AK10-9 actuators",
+    "Quadruped, 12 DOF",
+    "Stale-input safety gate",
+    "Closed-loop simulation validation"
+   ],
+   "links": [
+    {
+     "url": "https://www.youtube.com/watch?v=3kOm44Fk6FA",
+     "label": "Simulation — descending stairs with a depth camera"
+    }
+   ],
+   "id": "camp-guide-quadruped"
+  },
+  {
+   "title": "Vision-Guided Robotic Manipulation",
+   "titleEn": "5축 로봇 매니퓰레이터 비전 피킹",
+   "category": "AI Startup Camp",
+   "year": 2026,
+   "members": [],
+   "affiliation": "Undergraduate",
+   "summary": "A five-axis arm located and picked up an object using RGB-D vision. Selective image registration raised processing throughput from 5.5 to 30 frames per second in the test setup.",
+   "description": "Segmentation identifies the object. Median depth and the orientation of its mask guide the grasp. A spring latch lets the operator change end effectors without hand tools.\n\nThe team integrated the mechanism, vision and motion control and demonstrated the sequence on the physical arm.",
+   "tech": [
+    "Five-axis manipulator",
+    "YOLO segmentation",
+    "RGB-D registration with selective projection",
+    "Mask PCA pose estimation",
+    "Tool-free quick-change end effector",
+    "Runtime model_path switching",
+    "ROS 2 control stack",
+    "Pick-and-place"
+   ],
+   "links": [
+    {
+     "label": "Hardware — Grasping demonstration (2026 Summer)",
+     "url": "https://www.youtube.com/watch?v=FzLpVCO0hoo"
+    }
+   ],
+   "id": "camp-robot-arm"
+  },
+  {
+   "title": "Quadcopter Control and Verification",
+   "titleEn": "자작 드론 — 안전 전환·SIL 검증",
+   "category": "AI Startup Camp",
+   "year": 2026,
+   "members": [],
+   "affiliation": "Undergraduate",
+   "summary": "A custom quadcopter links flight software to tethered tests so engineers can compare control commands with actual motor output.",
+   "description": "The team designed the frame, flight-control board and firmware. Software-in-the-loop tests exercised mode transitions before tethered attitude-control trials.\n\nTelemetry logs compare estimated attitude, control commands and motor output during the tethered flights.",
+   "tech": [
+    "ESP32-S3 in-house flight firmware",
+    "Complementary-filter attitude estimation",
+    "Magnetometer yaw correction",
+    "Cascaded PID control",
+    "Host software-in-the-loop fault injection",
+    "Failsafe transition and auto-landing",
+    "3-D printed modular airframe",
+    "Real-time telemetry logging"
+   ],
+   "links": [
+    {
+     "label": "Tethered hover test",
+     "url": "https://www.youtube.com/watch?v=rzXcB2DWw48"
+    }
+   ],
+   "id": "camp-drone"
+  },
+  {
+   "title": "Rough-Terrain Robot Design",
+   "category": "Field Service Robots, Robot Core Components, Capstone Design",
+   "year": 2026,
+   "members": [],
+   "summary": "A six-wheel rover design was evaluated across eight simulated terrains to see how suspension geometry affects wheel contact and chassis motion.",
+   "description": "The study varied ten dimensions of a rocker-bogie suspension. A differential bar couples both sides of the chassis, and a numerical search compares geometry choices across courses.\n\nThe simulated courses included stairs, loose debris, rocks and slopes. The team also built a motor test bench and a 48 V power-distribution design.",
+   "tech": [
+    "Six-wheel rocker-bogie suspension",
+    "Ackermann steering",
+    "MuJoCo morphology optimization (10 independent parameters)",
+    "ODrive BLDC control",
+    "CAN motor integration",
+    "48 V power distribution",
+    "RS-485 Modbus load-motor control",
+    "Jetson Orin Nano"
+   ],
+   "links": [
+    {
+     "url": "https://www.youtube.com/watch?v=GnjQE_FoDWc",
+     "label": "Simulation — crossing a branch pile"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lA0oLV2ENrk",
+     "label": "Mechanism animation — rocker differential"
+    },
+    {
+     "label": "GitHub (power-train-sw)",
+     "url": "https://github.com/lightminn/power-train-sw"
+    },
+    {
+     "label": "Hardware — Motor test bench with live waveforms (2026 Spring)",
+     "url": "https://www.youtube.com/watch?v=EPvU7Viq9wY"
+    },
+    {
+     "label": "Simulation — Stair traversal (2026 Spring)",
+     "url": "https://www.youtube.com/watch?v=wVTjcJfhMA4"
+    }
+   ],
+   "affiliation": "Undergraduate, Graduate",
+   "titleEn": "극한환경 로커보기 로봇 — 형상 최적화",
+   "id": "extreme-rocker-bogie"
+  },
+  {
+   "title": "Intent Sensing for Guide Robots",
+   "category": "Field Service Robots, Capstone Design",
+   "year": 2026,
+   "members": [],
+   "summary": "A guide robot needs to know when its user wants to turn or stop. The team studied a handle that senses tilt and grip force, with a camera that measures hand position.",
+   "description": "Bench tests covered tilt sensing and a force-triggered stop. The perception work examined obstacles and mapping with a camera and laser ranging.\n\nA simulated quadruped demonstrated walking, turning and tilting.",
+   "tech": [
+    "Camera-based hand perception",
+    "IMU handle tilt sensing",
+    "Force-sensor emergency stop",
+    "Motor-based haptic interaction (planned)",
+    "Object detection",
+    "2-D LiDAR perception",
+    "Fusion quadruped design",
+    "Reinforcement-learning locomotion simulation"
+   ],
+   "links": [
+    {
+     "url": "https://www.youtube.com/watch?v=PKFB6Tz4duM",
+     "label": "Simulation — turning while walking"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=B4P_Y9qaJHw",
+     "label": "Simulation — quadruped gait and posture"
+    },
+    {
+     "label": "Quadruped walking · simulation (2026 Spring)",
+     "url": "https://www.youtube.com/watch?v=iWm1ETCVYks"
+    },
+    {
+     "label": "Quadruped gait and body tilt · simulation (2026 Spring)",
+     "url": "https://www.youtube.com/watch?v=12jo51wtPwk"
+    }
+   ],
+   "affiliation": "Undergraduate, Graduate",
+   "titleEn": "안내견 로봇 스마트 핸들 — 리드줄 의도 인식 (2026-1)",
+   "id": "guide-dog-quadruped"
+  },
+  {
+   "title": "Vision-Guided Mushroom Thinning",
+   "category": "Smart Agricultural Robots, Robot Core Components, Capstone Design",
+   "year": 2026,
+   "members": [],
+   "summary": "An operator selects a mushroom in an RGB-D camera view. A calibrated SCARA arm moves to that point and tilts its tool to match the growing surface.",
+   "description": "The system uses measured depth to locate the selected point in the robot’s coordinate frame. An added axis changes tool angle, while a separate motor drives the thinning tool.\n\nThe physical demonstration moved the arm from the selected image point to the hover and working positions.",
+   "tech": [
+    "SCARA with added tool-tilt axis",
+    "Intel RealSense RGB-D",
+    "ChArUco sensing-frame calibration",
+    "Camera-to-robot coordinate transformation",
+    "Drill-bit thinning end effector",
+    "Three-finger harvesting gripper",
+    "Rotary stem cutter",
+    "Raspberry Pi integrated Python control"
+   ],
+   "links": [
+    {
+     "label": "Hardware — Arm-joint test (2026 Spring, week 5)",
+     "url": "https://www.youtube.com/watch?v=K6GOzf3RbQc"
+    },
+    {
+     "label": "Hardware — Tool-tilt mechanism (2026 Spring, week 13)",
+     "url": "https://www.youtube.com/watch?v=oTJ7Ev3rjfo"
+    },
+    {
+     "label": "Hardware — Tool approach to substrate (2026 Spring, week 14)",
+     "url": "https://www.youtube.com/watch?v=qJ_DP0ArP_c"
+    },
+    {
+     "label": "Gripper descending to the mushroom bed (2026 Spring, week 14)",
+     "url": "https://www.youtube.com/watch?v=m9JE2U_HqS0"
+    },
+    {
+     "label": "Forstner-bit test on the mushroom bed",
+     "url": "https://www.youtube.com/watch?v=MPBkqHE4jQ8"
+    }
+   ],
+   "affiliation": "Undergraduate, Graduate",
+   "titleEn": "버섯 솎아내기 스카라 로봇 — 비전 판단 (2026-1)",
+   "id": "mushroom-scara"
+  },
+  {
+   "title": "Fault Diagnosis of Nutrient Pumps",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2026,
+   "members": [
+    "김정수",
+    "김민재",
+    "김재형",
+    "홍지헌"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A nutrient-circulation test loop makes pump faults observable. The loop simulates suction blockage and impeller imbalance, with live sensor readings and threshold alarms.",
+   "description": "A recirculating pipe loop provides a controlled setting for pump tests. The team built the loop, integrated the sensor channels on one board and connected them to a live interface.\n\nThreshold logic indicates abnormal operation from the measured signals.",
+   "tech": [
+    "Pump condition monitoring",
+    "Sensor acquisition",
+    "Threshold-based diagnosis",
+    "Real-time monitoring",
+    "Fault testbed"
+   ],
+   "links": [],
+   "titleEn": "펌프 고장진단 시스템",
+   "id": "pump-fault-monitoring"
+  },
+  {
+   "title": "Power Electronics for Plasma Generation",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "members": [],
+   "affiliation": "Graduate",
+   "summary": "A custom inverter and transformer generated ozone at 8 kV peak-to-peak in a surface-discharge test.",
+   "description": "The team designed and wound the resonant transformer, built the inverter board and tuned the drive to a measured resonance of 18.18 kHz.\n\nThe work also covered fan condition diagnosis and a wireless monitoring link.",
+   "tech": [
+    "SDBD ozone plasma",
+    "High-voltage inverter (8 kVpp)",
+    "Resonant transformer (18.18 kHz)",
+    "PWM duty control (STM32)",
+    "AMC1311 high-voltage sensing (design)",
+    "Altium PCB design",
+    "MATLAB blower-fan condition diagnosis",
+    "Raspberry Pi / LTE remote monitoring"
+   ],
+   "links": [
+    {
+     "label": "DBD plasma discharge test",
+     "url": "https://www.youtube.com/watch?v=RdDwtFZFurk"
+    }
+   ],
+   "titleEn": "식품저장용 SDBD 플라즈마 오존발생 장치",
+   "id": "plasma-ozone-power"
+  },
+  {
+   "title": "Reconfigurable Battery Matrix",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "members": [
+    "김수학",
+    "박진우",
+    "안상현"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A 32-cell battery prototype changes how four modules are connected, so one pack can serve different voltage demands.",
+   "description": "A main board and three synchronized boards coordinate four 8S1P modules. The three configurations are parallel, two-series/two-parallel and series.\n\nThe team designed the switching boards, the CAN-synchronized sequence and the precharge control that limits inrush current.",
+   "tech": [
+    "Reconfigurable battery matrix topology",
+    "Four 8S1P modules (32 cells)",
+    "Real-time series-parallel reconfiguration",
+    "200 V MOSFET (3.3 mΩ)",
+    "Pre-charge inrush suppression",
+    "Circulating-current and voltage-deviation balancing",
+    "TVS / emergency-stop protection design",
+    "Inter-module board synchronization"
+   ],
+   "links": [],
+   "titleEn": "매트릭스 배터리 직/병렬 변환 시스템",
+   "id": "reconfigurable-battery"
+  },
+  {
+   "title": "Learning-Assisted MPPT Control",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2026,
+   "members": [
+    "김민성",
+    "김종채",
+    "김태환",
+    "박소연"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A solar controller uses eight voltage–current samples to choose where to begin tracking peak power under uneven shade.",
+   "description": "A small neural network runs on the controller and estimates an initial duty ratio. Conventional perturb-and-observe control then refines the operating point.\n\nThe project produced a controller board and an embedded inference workflow.",
+   "tech": [
+    "STM32N657 (integrated NPU)",
+    "ANN-based MPPT (16-32-16-1)",
+    "Global MPP tracking under partial shading",
+    "Perturb-and-observe fine tracking",
+    "INT8 post-training quantization / TFLite",
+    "X-CUBE-AI on-device inference",
+    "MATLAB Simulink dataset generation",
+    "Buck converter with DMA ADC",
+    "SunPower C60 module"
+   ],
+   "links": [],
+   "titleEn": "인공지능 태양광 패널 MPPT 제어",
+   "id": "neural-mppt"
+  },
+  {
+   "title": "Sensor-Based Farm Vehicle Following",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2026,
+   "members": [],
+   "summary": "An agricultural vehicle retrofit translated sensor measurements into lever and joystick commands. Mean ranging error fell from 5 cm to 3 cm with RTK assistance in the reported tests.",
+   "description": "The team added electronic actuation to a hydrostatic drive and combined ultra-wideband sensing with inertial data. A dashboard displays vehicle state and sensor readings.\n\nPhysical tests confirmed forward and reverse control. Separate paired sensor trials emulated lead and following vehicles.",
+   "tech": [
+    "Electronic vehicle retrofit",
+    "Linear-actuator lever control",
+    "Relay-based directional control",
+    "UWB / IMU sensing",
+    "RTK cross-checking",
+    "Custom control and sensing PCBs",
+    "RS-485 communication",
+    "Real-time monitoring"
+   ],
+   "links": [
+    {
+     "label": "Earlier demonstration — Farm vehicle control (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=j_VgX5aubNA"
+    },
+    {
+     "label": "Earlier bench test — UWB ranging (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=0j-ArAtnMKQ"
+    }
+   ],
+   "affiliation": "Graduate",
+   "titleEn": "농기계 추종 주행 — HST 차량 전자제어 개조 (2026-1 추종제어팀)",
+   "id": "farm-follow-robot"
+  },
+  {
+   "title": "Perception-Guided Agricultural Navigation",
+   "category": "Smart Mobility Robots, Capstone Design",
+   "year": 2026,
+   "members": [],
+   "affiliation": "Graduate",
+   "summary": "In simulation, a farm robot followed a planned route and adjusted to the row it detected. The team tested depth-based row detection and path selection together in Gazebo.",
+   "description": "A depth camera estimates the center of the aisle. The controller switches between that local path and a global coverage route. Person detection can request a stop.\n\nTwo onboard computers exchanged the local path over Ethernet, and the integrated navigation test ran in Gazebo.",
+   "tech": [
+    "Depth-camera row-centerline extraction",
+    "Global/local path selection",
+    "Path-tracking control",
+    "UWB / IMU extended Kalman filter",
+    "Hailo person detection",
+    "Dual Raspberry Pi Ethernet link",
+    "Gazebo / RViz verification",
+    "Smartphone control and monitoring"
+   ],
+   "links": [
+    {
+     "label": "Earlier demonstration — Path planning (2025 Fall)",
+     "url": "https://www.youtube.com/watch?v=C7oTYVO60aA"
+    }
+   ],
+   "titleEn": "농업 로봇 경로생성 — 깊이영상·전역/지역 경로 추종 (2026-1 경로생성팀)",
+   "id": "ai-path-following"
+  },
+  {
+   "title": "Seed Omission Detection",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2025,
+   "members": [
+    "장정우",
+    "이예성",
+    "안한영"
+   ],
+   "affiliation": "Graduate",
+   "summary": "Four planter channels share one monitoring board. Gear-tooth sensing tracked the reference encoder in hand-rotated bench tests.",
+   "description": "A proximity sensor reads metal gear teeth from a custom mounting fixture. The controller accounts for the gear ratio by alternating five- and six-edge targets.\n\nThe display flags interrupted rotation, and the alarm lets the operator check the affected channel.",
+   "tech": [
+    "Inductive proximity sensor (PR08-1.5DN)",
+    "Indirect gear-rotation detection",
+    "3:2 gear ratio (60° seed plate / 90° sensing gear)",
+    "Edge counting with 5/6 target toggling",
+    "STM32F1 with debouncing and noise filtering",
+    "HMI (NX4827T043) four-channel monitoring",
+    "Custom 3-D printed jig",
+    "PWM alarm output"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Seed omission detection (2025 Fall)",
+     "url": "https://www.youtube.com/watch?v=HPRcYerxU-o"
+    },
+    {
+     "label": "Sample transport on the belt test rig (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=bpy9H17g8aI"
+    }
+   ],
+   "titleEn": "결주 감지 시스템",
+   "id": "seed-omission-detect"
+  },
+  {
+   "title": "Robotic Mushroom Harvesting",
+   "titleEn": "버섯 수확 로봇 — 그리퍼·절단부 설계 (2025-2)",
+   "year": 2025,
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "affiliation": "Graduate",
+   "summary": "A three-finger electric gripper holds a mushroom by its cap for harvesting. The prototype used torque feedback to stop closing at a 4 N·m target.",
+   "tech": [
+    "SCARA integration",
+    "Three-finger electric gripper",
+    "7:1 planetary reducer",
+    "Torque-feedback grasp control",
+    "Rotary stem cutting",
+    "EtherCAT",
+    "Raspberry Pi Python control",
+    "STM32G474 / UART / CAN"
+   ],
+   "description": "The team compared suction and finger grippers, then built an electric gripper with silicone pads and a 7:1 planetary reducer.\n\nThe gripper was mounted on a robot arm for a grasp-and-harvest sequence. The team also built a rotary stem cutter.",
+   "members": [],
+   "links": [
+    {
+     "label": "Follow-up gripper demonstration (2026 Spring)",
+     "url": "https://www.youtube.com/watch?v=ZNlCtkstr-U"
+    },
+    {
+     "label": "Hardware — Electric gripper test (2025 Fall, week 14)",
+     "url": "https://www.youtube.com/watch?v=dud9Qlo4BoQ"
+    },
+    {
+     "label": "Hardware — Rotary cutter test (2025 Fall, week 15)",
+     "url": "https://www.youtube.com/watch?v=G72wAhqv61U"
+    },
+    {
+     "label": "Suction end-effector approaching a mushroom",
+     "url": "https://www.youtube.com/watch?v=mtnFhYW-HTM"
+    },
+    {
+     "label": "Cutting unit shearing a leaf (2025 Fall)",
+     "url": "https://www.youtube.com/watch?v=jOJrA8MhpHs"
+    }
+   ],
+   "id": "mushroom-harvest"
+  },
+  {
+   "title": "Edge-Based Actuator Fault Diagnosis",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2025,
+   "members": [
+    "하진우",
+    "김종채"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A sensing board and an edge computer analyze ball-screw vibration next to the actuator.",
+   "description": "A custom sensing board and embedded firmware collect vibration data. The study compared the spectra of normal and fault samples.\n\nThe team moved spectral processing from a server to the edge device to study local diagnosis.",
+   "tech": [
+    "Edge-device AI diagnosis",
+    "FFT-based fault algorithm",
+    "In-house PCB design with PoE",
+    "Coefficient-of-variation sensor placement optimization",
+    "Vibration and temperature sensing",
+    "Data compression and wireless transmission",
+    "Integrated management UI"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Edge-based actuator diagnosis (2025 Fall)",
+     "url": "https://www.youtube.com/watch?v=S3GF_R3Qn-E"
+    }
+   ],
+   "titleEn": "볼스크류 고장진단 — 서버에서 엣지로 재설계",
+   "id": "ballscrew-edge-diagnosis"
+  },
+  {
+   "title": "Battery Swapping for Shared Mobility",
+   "titleEn": "공유 모빌리티 배터리 스왑 스테이션 (2025-2)",
+   "year": 2026,
+   "category": "Smart Mobility Robots, Capstone Design",
+   "affiliation": "Undergraduate, Graduate",
+   "summary": "A battery-swap station prototype reads battery-management data from each pack over CAN.",
+   "tech": [
+    "STM32G474RE",
+    "CAN communication",
+    "ISO1042 isolated transceiver",
+    "Per-slot control board redesign",
+    "TCP server with web GUI",
+    "Battery state monitoring",
+    "3-D printed slot housing",
+    "MATLAB Simulink with C Caller"
+   ],
+   "description": "The team redesigned the slot controller board with CAN communication and simulated the firmware before deployment.\n\nA dashboard design presents voltage, current, temperature and cell state by slot.",
+   "links": [
+    {
+     "label": "Demonstration — Battery swapping (2025 Fall)",
+     "url": "https://www.youtube.com/watch?v=2w4k4AoRGjg"
+    }
+   ],
+   "members": [],
+   "id": "shared-mobility-bss"
+  },
+  {
+   "title": "Condition Monitoring for PV Inverters",
+   "titleEn": "태양광 인버터 고장진단 (2025-2)",
+   "year": 2025,
+   "category": "Robot Core Components, Capstone Design",
+   "affiliation": "Graduate",
+   "summary": "A retrofit sensing board collects inverter current and voltage and sends them to an embedded computer for condition monitoring.",
+   "tech": [
+    "Photovoltaic inverter diagnostics",
+    "Retrofit external sensor board",
+    "WCS7700 / HO 6-P current sensing",
+    "ZMPT101B voltage sensing",
+    "Edge-device feature extraction",
+    "Autoencoder anomaly detection",
+    "STM32 to Raspberry Pi over UART",
+    "Wi-Fi web server reporting"
+   ],
+   "description": "The team designed and assembled the board, tested data acquisition and connected the controller to a local processor.\n\nA spectral-analysis workflow was developed with a public bearing dataset.",
+   "members": [],
+   "links": [],
+   "id": "pv-inverter-monitoring"
+  },
+  {
+   "title": "Regenerative Voltage Control for Robot Lifts",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2025,
+   "members": [],
+   "affiliation": "Graduate",
+   "summary": "Lowering a robot lift returns energy to its DC bus. A braking circuit was tested during a two-second descent with a 30 kg load.",
+   "description": "The controller switches a braking resistor as bus voltage rises. The team designed the clamp circuit, the control board and the threshold logic.\n\nThe 41 V bench setup used 43.5 V and 42.5 V thresholds with a 10 Ω, 200 W resistor.",
+   "tech": [
+    "MOSFET voltage clamping",
+    "Regenerative braking / back-EMF control",
+    "STM32G474 (250 kHz hysteresis)",
+    "Braking resistor (200 W, 10-27 Ω)",
+    "ACS722 current sensor / ACPL-C87B voltage sensor",
+    "TC4420 gate driver with IRFZ440N",
+    "CAN-based control",
+    "Plug-and-play retrofit PCB"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Robot lift stability (2025 Fall)",
+     "url": "https://www.youtube.com/watch?v=Upydv-g_jog"
+    },
+    {
+     "label": "Hardware — Lift bench test (24 V battery, 30 kg)",
+     "url": "https://www.youtube.com/watch?v=aQJgyJr8KOQ"
+    }
+   ],
+   "titleEn": "택배배달 로봇 안정성 확보 모듈",
+   "id": "robot-lift-stability"
+  },
+  {
+   "title": "Ball Screw Actuator Diagnostics",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2025,
+   "members": [],
+   "affiliation": "Graduate",
+   "summary": "A ball-screw testbed learns normal vibration patterns and flags departures while showing three-axis acceleration and temperature in real time.",
+   "description": "A custom board collects acceleration and temperature as a servo drives the actuator. A recurrent autoencoder learns from normal sequences.\n\nThe monitoring interface compares reconstruction error with an adjustable threshold.",
+   "tech": [
+    "LSTM autoencoder anomaly detection",
+    "Reconstruction error with threshold criterion",
+    "Three-axis accelerometer and temperature sensor PCB",
+    "STM32CubeIDE / Altium Designer",
+    "MATLAB real-time monitoring",
+    "MR Configurator servo drive",
+    "Wireless transmission (400 / 500 Hz)"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Actuator diagnosis (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=Olvjd0nF1xA"
+    },
+    {
+     "label": "Simulation — Sliding-structure analysis (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=E1i7aMczliQ"
+    }
+   ],
+   "titleEn": "볼스크류 액추에이터 고장진단 — LSTM 오토인코더",
+   "id": "ballscrew-diagnosis"
+  },
+  {
+   "title": "Digital-Twin Boxing Training",
+   "category": "Capstone Design",
+   "year": 2025,
+   "members": [
+    "장석용"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A boxing trainer connects motion sensors on the glove and bag to a digital scene. The prototype lets developers inspect how two wireless data streams translate into motion.",
+   "description": "An embedded controller samples acceleration and sends measurements over a radio link. The visualization maps the sensor streams into a virtual training environment.\n\nThe team demonstrated acquisition, transmission and motion visualization.",
+   "tech": [
+    "Accelerometer sensing over SPI",
+    "STM32-Unity integration",
+    "2.4 GHz wireless link (pipe 0/1, N:1)",
+    "Digital twin",
+    "Blender 3-D modeling",
+    "Altium PCB design",
+    "Posture scoring (in development)",
+    "UWB positioning experiments"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Digital-twin boxing (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=4hfPQ_CoSkI"
+    }
+   ],
+   "titleEn": "디지털 트윈 스마트 복싱 훈련 시스템",
+   "id": "digital-twin-boxing"
+  },
+  {
+   "title": "Tactile Guitar Transcription",
+   "category": "Capstone Design",
+   "year": 2025,
+   "members": [
+    "이동현",
+    "추정훈"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A guitar prototype reads finger position from electrical contact between a string and a fret. A second signal captures information about note duration and intensity.",
+   "description": "A flexible circuit routes the contact signals to a controller. The analog channel measures string vibration with a bias and amplification stage.\n\nThe team designed the flexible circuit and demonstrated the analog channel on a breadboard with a desktop interface.",
+   "tech": [
+    "STM32 ADC sensing",
+    "Flexible PCB design (24-pin FPC)",
+    "String-fret contact detection",
+    "DC bias with 5x amplifier",
+    "Analog input filtering",
+    "MCP6002 operational amplifier",
+    "Altium schematic and PCB",
+    "Python GUI over serial",
+    "Note duration and intensity extraction"
+   ],
+   "links": [
+    {
+     "label": "Smart guitar note-input monitoring",
+     "url": "https://www.youtube.com/watch?v=K62I2JKe1K4"
+    }
+   ],
+   "titleEn": "촉각센싱 기반 기타 타브 채보",
+   "id": "guitar-tab-tactile"
+  },
+  {
+   "title": "High-Voltage DC/DC Conversion",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2025,
+   "members": [
+    "김가언",
+    "김재우",
+    "서혁준"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A programmable high-voltage converter lets researchers vary switching frequency and duty cycle while monitoring output. The encapsulated prototype reached about 16 kV in a reported test.",
+   "description": "The design combines a push-pull stage, a transformer and a voltage multiplier. Firmware replaces a fixed analog control circuit, giving the team direct access to the switching parameters.\n\nThe team built two board revisions and added epoxy insulation in the second. The design target is 30 kV.",
+   "tech": [
+    "STM32 PWM control",
+    "Push-pull converter",
+    "21-stage Cockcroft-Walton multiplier",
+    "1:60 transformer",
+    "ADC feedback with soft start",
+    "Ball soldering and epoxy molding",
+    "Altium PCB design",
+    "ANSYS SIwave EMI analysis",
+    "Bluetooth wireless control"
+   ],
+   "links": [],
+   "titleEn": "30kV 고전압 DC/DC 컨버터",
+   "id": "hv-converter-30kv"
+  },
+  {
+   "title": "Motor Drives for Shared Mobility",
+   "category": "Smart Mobility Robots, Robot Core Components, Capstone Design",
+   "year": 2025,
+   "members": [],
+   "summary": "An electric scooter became a testbed for developing motor-drive and battery-monitoring hardware.",
+   "description": "The team combined a motor inverter, controller and battery monitoring with sensor data acquisition. Four-cell and ten-cell boards supported charging, protection and cell monitoring.\n\nThe later prototype forwarded pack readings to a server for inspection alongside drive signals.",
+   "tech": [
+    "STM32 motor-drive control",
+    "Three-phase inverter / BLDC control",
+    "BQ76942 battery management",
+    "I2C / UART monitoring",
+    "MATLAB Simulink",
+    "KX134 vibration / TMP102 temperature sensing",
+    "MQTT / Wi-Fi dashboard"
+   ],
+   "links": [
+    {
+     "label": "Kickboard drive and monitoring (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=jLFYQKQPM64"
+    },
+    {
+     "label": "Kickboard drive and monitoring (2024 Fall)",
+     "url": "https://www.youtube.com/watch?v=HEHpBiI6kRo"
+    },
+    {
+     "label": "Hardware — Wheel-motor Hall signals (2025 Spring)",
+     "url": "https://www.youtube.com/watch?v=4QmXCVQLlQE"
+    }
+   ],
+   "affiliation": "Undergraduate, Graduate",
+   "titleEn": "공유 킥보드 모터드라이브·고장진단 (2024-2 ~ 2025-1)",
+   "id": "shared-mobility"
+  },
+  {
+   "title": "Autonomous Greenhouse Coverage",
+   "category": "Smart Agricultural Robots, Capstone Design",
+   "year": 2025,
+   "members": [],
+   "summary": "In a recorded driving test, a tracked robot followed a planned route with a lateral root-mean-square error of 0.362 m. The team also demonstrated a stop indication when a person approached.",
+   "description": "Radio ranging and inertial measurements provide position estimates inside the greenhouse. The controller tracks a planned route along the growing area.\n\nThe field footage shows the vehicle in a greenhouse and a separate person-triggered stop indication.",
+   "tech": [
+    "UWB absolute localization",
+    "9-axis IMU (WT901)",
+    "Kalman-filter sensor fusion",
+    "ROS 2",
+    "Raspberry Pi 5",
+    "Hailo-8 AI accelerator (26 TOPS)",
+    "Object-detection safety function",
+    "Coverage path planning and tracking"
+   ],
+   "links": [
+    {
+     "label": "Field video · tracked robot in a greenhouse (27 seconds)",
+     "url": "https://drive.google.com/open?id=12wMps-Hy_tZQFBU-4-eQU_o7kX0n1kDd"
+    },
+    {
+     "label": "Hardware — Greenhouse alignment maneuver (2025 Fall, week 10)",
+     "url": "https://www.youtube.com/watch?v=uI4wxr9YMfU"
+    },
+    {
+     "label": "Greenhouse robot driving and turning",
+     "url": "https://www.youtube.com/watch?v=nYv3mvBUuoA"
+    },
+    {
+     "label": "RUN/STOP on worker approach",
+     "url": "https://www.youtube.com/watch?v=S8ipcNwIvIc"
+    }
+   ],
+   "affiliation": "Graduate",
+   "titleEn": "시설농가용 자율주행 로봇",
+   "id": "farm-coverage-amr"
+  },
+  {
+   "title": "Custom Flight-Control Platform",
+   "category": "Robot Core Components",
+   "year": 2025,
+   "members": [
+    "강성우",
+    "이상훈",
+    "김광민"
+   ],
+   "summary": "A custom flight controller brings sensor fusion, wireless commands and motor outputs into one tethered-test log.",
+   "description": "The onboard software combines inertial and heading measurements with feedback control. The team also investigated a second inertial sensor configuration.\n\nTethered-test records let engineers compare estimated attitude with motor commands and investigate differences between channels.",
+   "tech": [
+    "ESP32-S3",
+    "PlatformIO / Arduino",
+    "MPU6050 IMU",
+    "Kalman filter and PID",
+    "DShot / PWM ESC control",
+    "DualSense with pygame",
+    "Python (pandas, matplotlib)",
+    "Real-time CSV logging"
+   ],
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/lightminn/zetin-drone"
+    }
+   ],
+   "affiliation": "Undergraduate",
+   "titleEn": "자작 드론 — 자체 비행 펌웨어",
+   "id": "zetin-drone"
+  },
+  {
+   "title": "RoboCup Humanoid Platform",
+   "category": "Field Service Robots",
+   "year": 2025,
+   "members": [],
+   "summary": "A humanoid soccer robot combined a team-built upper body with an existing lower-body platform. The team won the Humanoid Adult Size division at RoboCup Korea Open 2026.",
+   "description": "The project connected ball and goal tracking to a motion state machine. The team designed and built the upper body and integrated inertial sensing with motion control.\n\nCompetition operation provided an integration test for perception and movement.",
+   "tech": [
+    "Humanoid system integration",
+    "IMU feedback",
+    "State-machine control",
+    "Ball and goal tracking",
+    "Simulation-assisted development",
+    "RoboCup soccer"
+   ],
+   "links": [],
+   "affiliation": "Undergraduate",
+   "titleEn": "로보컵 2족보행 로봇",
+   "id": "robocup-biped"
+  },
+  {
+   "title": "Embedded Line-Following Robot",
+   "category": "Robot Core Components",
+   "year": 2025,
+   "members": [],
+   "summary": "A compact line-following robot turns infrared measurements into steering corrections through a custom motor-drive board.",
+   "description": "The sensor array estimates displacement from a marked track. A feedback controller adjusts motor commands as the track curves.\n\nThe platform lets students test the trade-off between speed, tracking error and stability using the same chassis and electronics.",
+   "tech": [
+    "Infrared line sensing",
+    "Feedback control",
+    "DC motor drive",
+    "Embedded electronics",
+    "Chassis integration",
+    "Track testing"
+   ],
+   "links": [],
+   "affiliation": "Undergraduate",
+   "titleEn": "라인트레이서 로봇",
+   "id": "line-tracer"
+  },
+  {
+   "title": "Automated Vegetable Cutting",
+   "category": "Field Service Robots, Capstone Design",
+   "year": 2024,
+   "members": [
+    "고태우",
+    "김동현"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A tracked mechanism travels over a cutting board to slice vegetables. The chassis demonstrated forward and reverse travel at two speed settings.",
+   "description": "The design keeps the cutting board fixed and moves the mechanism over it. The team designed a cam-driven cutting stage from published cutting-force data and built the tracked chassis.\n\nThis undergraduate project was supervised at Korea University of Technology and Education (KOREATECH), the principal investigator's previous affiliation.",
+   "tech": [
+    "Tracked traversal mechanism",
+    "Da Vinci cam (Fibonacci spiral)",
+    "BLDC double-worm geared motor (1/50)",
+    "BLMD-50-P motor driver",
+    "Arduino Mega 2560",
+    "LCD interface (planned)",
+    "Coupling design",
+    "Cutting-force design from literature",
+    "3-D modeling"
+   ],
+   "links": [],
+   "titleEn": "자동 채소 절단기",
+   "id": "cooking-veg-cutter"
+  },
+  {
+   "title": "Electric Vehicle Conversion",
+   "category": "Smart Mobility Robots, Robot Core Components, Capstone Design",
+   "year": 2023,
+   "members": [],
+   "affiliation": "Graduate",
+   "summary": "A compact combustion-engine vehicle was converted to electric drive and completed a campus circuit. The project links powertrain sizing to mechanical and electrical integration.",
+   "description": "The team selected a 20 kW permanent-magnet motor and a 144 V battery system, adapted the drivetrain and integrated the inverter with the original vehicle controls.\n\nThe road demonstration verified operation of the assembled vehicle. The project records how mechanical fit and control interfaces constrained the conversion.\n\nThis undergraduate project was supervised at Korea University of Technology and Education (KOREATECH), the principal investigator's previous affiliation.",
+   "tech": [
+    "Three-phase PMSM, 20 kW / 144 V",
+    "Inverter pin-map analysis and CAN integration",
+    "Vehicle-dynamics motor sizing",
+    "144 V lithium pack (SDI 94 Ah, 40S)",
+    "BMS with Anderson connectors",
+    "144 V to 12 V dc-dc converter",
+    "Engine-bay bracket design and welding",
+    "Electric vacuum brake",
+    "Drive shaft machining"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Electric vehicle conversion (2023)",
+     "url": "https://www.youtube.com/watch?v=n-rZ-5iYRYM"
+    }
+   ],
+   "titleEn": "내연기관차-전기차 개조",
+   "id": "ev-conversion"
+  },
+  {
+   "title": "Wall-Climbing Inspection Robot",
+   "category": "Field Service Robots, Capstone Design",
+   "year": 2023,
+   "members": [],
+   "affiliation": "Graduate",
+   "summary": "A wall-climbing prototype combines three suction motors with six driven wheels. The study examines how to maintain adhesion without creating excessive rolling resistance.",
+   "description": "The team tested sealing materials and wheel arrangements for motion on vertical surfaces. Ultrasonic sensing provides distance information for the controller.\n\nThe prototype moved on walls and glass and changed direction on the surface.\n\nThis undergraduate project was supervised at Korea University of Technology and Education (KOREATECH), the principal investigator's previous affiliation.",
+   "tech": [
+    "Three rotating suction motors",
+    "D-profile weatherstrip and sponge-tape sealing",
+    "Six-wheel drive with ball rollers",
+    "Three ultrasonic sensors for automatic control",
+    "Ascent and descent support bearings",
+    "Suction-friction trade-off optimization",
+    "Combined rotation and translation mobility",
+    "Streamlined lightweight structure",
+    "Non-destructive inspection (proposed application)"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Wall-climbing robot (2023)",
+     "url": "https://www.youtube.com/watch?v=yWV2FZ-NSW8"
+    },
+    {
+     "label": "Hardware — Wall-direction change (2023)",
+     "url": "https://www.youtube.com/watch?v=7n-qZoX1Gik"
+    },
+    {
+     "label": "Robot moving on a glass window",
+     "url": "https://www.youtube.com/watch?v=3CIPLUafFt4"
+    }
+   ],
+   "titleEn": "벽면 등반 로봇 (다용도 벽 이동장치)",
+   "id": "wall-climbing-robot"
+  },
+  {
+   "title": "Real-Time Access Monitoring",
+   "category": "Field Service Robots, Capstone Design",
+   "year": 2023,
+   "members": [
+    "김민재",
+    "이강민"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A depth camera and local processor count people moving through a building entrance. A backup battery keeps the system running during a power outage.",
+   "description": "The prototype combines person detection and depth measurements to track movement at the doorway. Local processing supplies occupancy information to the monitoring interface.\n\nThe team built the vision software, the battery-backed power supply and the modular enclosure.\n\nThis undergraduate project was supervised at Korea University of Technology and Education (KOREATECH), the principal investigator's previous affiliation.",
+   "tech": [
+    "YOLOv3-tiny object detection",
+    "Jetson Nano B01",
+    "Intel RealSense D455",
+    "OpenCV / Python",
+    "matplotlib and pandas dashboard",
+    "3S3P BMS with cell balancing",
+    "SMPS with uninterruptible supply",
+    "LM2576 regulator",
+    "LTspice / KiCad PCB"
+   ],
+   "links": [
+    {
+     "label": "Demonstration — Access monitoring (2023)",
+     "url": "https://www.youtube.com/watch?v=iolA4fSZcKA"
+    }
+   ],
+   "titleEn": "실시간 빌딩 출입 모니터링 시스템",
+   "id": "access-monitoring"
+  },
+  {
+   "title": "Torque-Assist Motor Drive",
+   "category": "Robot Core Components, Capstone Design",
+   "year": 2022,
+   "members": [
+    "오민균",
+    "이현수",
+    "김명성"
+   ],
+   "affiliation": "Graduate",
+   "summary": "A thumb lever controls motor assistance on a wheeled suitcase. Current feedback lets the drive adjust pulling torque while a freewheel permits unpowered travel.",
+   "description": "The lever sets the current request. A proportional–integral controller compares it with measured motor current and adjusts the drive voltage through pulse-width modulation.\n\nThe team designed the mechanical coupling and the control model for a 20-inch carrier.\n\nThis undergraduate project was supervised at Korea University of Technology and Education (KOREATECH), the principal investigator's previous affiliation.",
+   "tech": [
+    "ATmega128 (AVR)",
+    "PI current (torque) control",
+    "Current feedback with PWM voltage output",
+    "0-5 V throttle (0-1.6 A)",
+    "Geared motor (1/14, 0-383 r/min)",
+    "One-way clutch",
+    "12 V dc supply"
+   ],
+   "links": [],
+   "titleEn": "전동 캐리어 보조 모터 드라이브 시스템",
+   "id": "cargo-assist-motordrive"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seed Omission Detection · Design &amp; Control Lab</title>
+<meta name="description" content="Four planter channels share one monitoring board. Gear-tooth sensing tracked the reference encoder in hand-rotated bench tests.">
+<link rel="stylesheet" href="../detail.css"></head><body>
+<main><a class="back" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a>
+<img class="page__heroimg" src="cover.jpg" width="1200" alt="결주 감지 시스템">
+<h1 lang="en">Seed Omission Detection</h1>
+<div class="subtitle">결주 감지 시스템</div>
+<p class="page__sum" lang="en">Four planter channels share one monitoring board. Gear-tooth sensing tracked the reference encoder in hand-rotated bench tests.</p>
+<section class="media videos"><h2>영상</h2><div class="grid"><figure class=""><iframe title="Demonstration — Seed omission detection (2025 Fall)" loading="lazy" src="https://www.youtube-nocookie.com/embed/HPRcYerxU-o?playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>Demonstration — Seed omission detection (2025 Fall)</figcaption></figure><figure class=""><iframe title="Sample transport on the belt test rig (2025 Spring)" loading="lazy" src="https://www.youtube-nocookie.com/embed/bpy9H17g8aI?playsinline=1&amp;rel=0" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><figcaption>Sample transport on the belt test rig (2025 Spring)</figcaption></figure></div></section>
+<section class="media figs"><h2>그래프·결과</h2><div class="photos"><figure><img src="seed_g1.webp" loading="lazy" role="button" tabindex="0" alt="Slow rotation: gear sensor, optical sensor and reference encoder counts"><figcaption>Slow rotation: gear sensor, optical sensor and reference encoder counts</figcaption></figure><figure><img src="seed_g2.webp" loading="lazy" role="button" tabindex="0" alt="Fast rotation: gear sensor, optical sensor and reference encoder counts"><figcaption>Fast rotation: gear sensor, optical sensor and reference encoder counts</figcaption></figure></div></section>
+<section class="media "><h2>사진</h2><div class="photos"><img src="1.webp" loading="lazy" role="button" tabindex="0" alt="Seed Omission Detection · 사진 1 확대"><img src="2.webp" loading="lazy" role="button" tabindex="0" alt="Seed Omission Detection · 사진 2 확대"><img src="3.webp" loading="lazy" role="button" tabindex="0" alt="Seed Omission Detection · 사진 3 확대"><img src="seed_p1.webp" loading="lazy" role="button" tabindex="0" alt="Seed Omission Detection · 추가 사진 1 확대"></div></section>
+<h2>프로젝트 개요</h2><div class="md" lang="en"><p>A proximity sensor reads metal gear teeth from a custom mounting fixture. The controller accounts for the gear ratio by alternating five- and six-edge targets.</p><p>The display flags interrupted rotation, and the alarm lets the operator check the affected channel.</p></div>
+<dl><dt>소속</dt><dd>Graduate</dd><dt>연도</dt><dd>2025-2</dd><dt>분야</dt><dd class="tags"><span>Smart Agricultural Robots</span><span>Capstone Design</span></dd><dt>참여 부원</dt><dd>장정우, 이예성, 안한영</dd><dt>사용 기술</dt><dd class="tags"><span>Inductive proximity sensor (PR08-1.5DN)</span><span>Indirect gear-rotation detection</span><span>3:2 gear ratio (60° seed plate / 90° sensing gear)</span><span>Edge counting with 5/6 target toggling</span><span>STM32F1 with debouncing and noise filtering</span><span>HMI (NX4827T043) four-channel monitoring</span><span>Custom 3-D printed jig</span><span>PWM alarm output</span></dd></dl>
+
+<a class="bottom" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a></main>
+<dialog aria-label="사진 확대"><img alt=""><button aria-label="닫기">×</button></dialog>
+<script src="../photo.js"></script></body></html>

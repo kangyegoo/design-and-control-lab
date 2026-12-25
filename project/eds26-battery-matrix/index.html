@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Modular Battery Matrix with CAN Coordination · Design &amp; Control Lab</title>
+<meta name="description" content="Two battery submodules changed between parallel and series connections in 10–14 ms on the bench. A common CAN command coordinates the switches.">
+<link rel="stylesheet" href="../detail.css"></head><body>
+<main><a class="back" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a>
+<img class="page__heroimg" src="cover.jpg" width="1200" alt="매트릭스 배터리 — CAN 동기 전환 서브모듈·마스터 보드">
+<h1 lang="en">Modular Battery Matrix with CAN Coordination</h1>
+<div class="subtitle">매트릭스 배터리 — CAN 동기 전환 서브모듈·마스터 보드</div>
+<p class="page__sum" lang="en">Two battery submodules changed between parallel and series connections in 10–14 ms on the bench. A common CAN command coordinates the switches.</p>
+
+<section class="media "><h2>사진</h2><div class="photos"><img src="1.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 1 확대"><img src="2.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 2 확대"><img src="3.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 3 확대"><img src="4.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 4 확대"><img src="5.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 5 확대"><img src="6.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 6 확대"><img src="7.webp" loading="lazy" role="button" tabindex="0" alt="Modular Battery Matrix with CAN Coordination · 사진 7 확대"></div></section>
+<h2>프로젝트 개요</h2><div class="md" lang="en"><p>A master board schedules the transition after the submodules acknowledge the requested state. In timing tests on development boards, the switching instants differed by 0.13 µs.</p><p>The team built and assembled the submodule boards and the master board. Two physical submodules switched between parallel and series operation with single lithium cells at loads of 0.1 to 0.5 A.</p><p>A four-unit simulation covers parallel, two-series/two-parallel and series operation and was used to design the precharge sequence.</p></div>
+<dl><dt>소속</dt><dd>Undergraduate</dd><dt>연도</dt><dd>2026-2</dd><dt>분야</dt><dd class="tags"><span>Robot Core Components</span><span>Capstone Design</span></dd><dt>참여 부원</dt><dd>전완, 김서현, 박소린</dd><dt>사용 기술</dt><dd class="tags"><span>Reconfigurable battery (4P / 2S2P / 4S)</span><span>MOSFET switching submodules</span><span>STM32G0 / STM32G474</span><span>CAN synchronization (500 kbps)</span><span>Buck converter</span><span>Switching-hazard analysis</span><span>Heartbeat timeout</span><span>Submodule PCB bring-up</span></dd></dl>
+
+<a class="bottom" href="https://sites.google.com/view/design-and-control/projects">← 목록으로</a></main>
+<dialog aria-label="사진 확대"><img alt=""><button aria-label="닫기">×</button></dialog>
+<script src="../photo.js"></script></body></html>
